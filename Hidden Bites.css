@@ -1,0 +1,515 @@
+/* GENERAL STYLING */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 85px;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f7f3eb;
+    color: #292820;
+}
+
+
+/* NAVBAR */
+
+header {
+    background-color: #fffdf8;
+    padding: 22px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.logo {
+    font-family: Georgia, serif;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #b96f50;
+}
+
+nav a {
+    text-decoration: none;
+    color: #444;
+    margin-left: 22px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #b96f50;
+}
+
+
+/* HERO SECTION */
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 75px 7%;
+    background-color: #fffdf8;
+    gap: 40px;
+}
+
+.hero-text {
+    width: 50%;
+}
+
+.hero-text h1 {
+    font-family: Georgia, serif;
+    font-size: 65px;
+    margin: 20px 0;
+    line-height: 1.1;
+}
+
+.hero-text h1 span {
+    color: #b96f50;
+}
+
+.hero-text p {
+    color: #777;
+    line-height: 1.8;
+    font-size: 15px;
+}
+
+.hero-text a {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 14px 25px;
+    background-color: #78866b;
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    transition: 0.3s;
+}
+
+.hero-text a:hover {
+    background-color: #59684e;
+    transform: translateY(-3px);
+}
+
+
+/* HERO IMAGE */
+
+.hero-image {
+    width: 45%;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    border-radius: 150px 150px 10px 10px;
+}
+
+
+/*GENERAL SECTION */
+
+section {
+    padding: 65px 7%;
+}
+
+.section-title {
+    font-family: Georgia, serif;
+    font-size: 40px;
+    margin: 15px 0;
+}
+
+.subtitle {
+    color: #777;
+    margin-bottom: 30px;
+    line-height: 1.7;
+}
+
+.eyebrow {
+    color: #78866b;
+    letter-spacing: 3px;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+
+/* EXPLORE COUNTRIES SECTION*/
+
+.country-container {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 18px;
+}
+
+.country {
+    background-color: #fffdf8;
+    padding: 25px 10px;
+    text-align: center;
+    border-radius: 12px;
+    border: 1px solid #e8e1d5;
+    transition: 0.3s ease;
+}
+
+.country:hover {
+    background-color: #e9e8dd;
+    transform: translateY(-6px);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.07);
+}
+
+.country a {
+    text-decoration: none;
+    color: #292820;
+}
+
+.country img {
+    width: 65px;
+    height: 45px;
+    object-fit: cover;
+    border-radius: 5px;
+    margin-bottom: 10px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.12);
+}
+
+.country h3 {
+    font-family: Georgia, serif;
+    margin-top: 5px;
+}
+
+.country small {
+    display: block;
+    color: #888;
+    margin-top: 6px;
+    font-size: 11px;
+}
+
+
+/* RESTAURANT SECTION */
+
+.restaurant-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.restaurant {
+    background-color: #fffdf8;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid #e8e1d5;
+    transition: 0.3s ease;
+}
+
+.restaurant:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.restaurant img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.restaurant:hover img {
+    transform: scale(1.04);
+}
+
+.restaurant-content {
+    padding: 20px;
+}
+
+.restaurant-content h3 {
+    font-family: Georgia, serif;
+    font-size: 23px;
+    margin: 12px 0;
+}
+
+.restaurant-content p {
+    color: #777;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.location {
+    color: #78866b;
+    font-size: 11px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.rating {
+    margin-top: 15px;
+    padding-top: 12px;
+    border-top: 1px solid #e8e1d5;
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+}
+
+.rating span:last-child {
+    color: #b96f50;
+}
+
+
+/*GEM OF THE DAY*/
+
+.gem {
+    display: flex;
+    background-color: #e9e8dd;
+    padding: 0;
+}
+
+.gem img {
+    width: 50%;
+    height: 380px;
+    object-fit: cover;
+}
+
+.gem-content {
+    padding: 65px 7%;
+    width: 50%;
+}
+
+.gem-content h2 {
+    font-family: Georgia, serif;
+    font-size: 42px;
+    margin: 20px 0;
+}
+
+.gem-content p {
+    color: #666;
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+
+/*ABOUT SECTION*/
+
+.about {
+    background-color: #34392e;
+    color: white;
+    text-align: center;
+}
+
+.about h2 {
+    font-family: Georgia, serif;
+    font-size: 42px;
+    margin: 20px 0;
+}
+
+.about p {
+    max-width: 650px;
+    margin: auto;
+    color: #ddd;
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+
+/* =================================
+   NEWSLETTER SECTION
+================================= */
+
+.newsletter {
+    text-align: center;
+    background-color: #eee7db;
+}
+
+.newsletter h2 {
+    font-family: Georgia, serif;
+    font-size: 38px;
+    margin: 15px 0;
+}
+
+.newsletter p {
+    color: #777;
+    margin-bottom: 20px;
+}
+
+.button {
+    display: inline-block;
+    background-color: #78866b;
+    color: white;
+    padding: 14px 25px;
+    text-decoration: none;
+    border-radius: 30px;
+    transition: 0.3s;
+}
+
+.button:hover {
+    background-color: #59684e;
+    transform: translateY(-3px);
+}
+
+
+/* =================================
+   MORE GEMS SECTION
+================================= */
+
+.more-gems {
+    text-align: center;
+    background-color: #fffdf8;
+    padding: 75px 15%;
+}
+
+.more-gems h2 {
+    font-family: Georgia, serif;
+    font-size: 42px;
+    margin: 20px 0;
+    color: #292820;
+}
+
+.more-gems p {
+    max-width: 700px;
+    margin: auto;
+    color: #777;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.more-text {
+    margin-top: 30px;
+    color: #b96f50;
+    font-family: Georgia, serif;
+    font-size: 18px;
+    font-style: italic;
+    letter-spacing: 1px;
+}
+
+
+/* =================================
+   FOOTER
+================================= */
+
+footer {
+    background-color: #25291f;
+    color: white;
+    padding: 30px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+footer p {
+    font-size: 12px;
+    color: #ccc;
+}
+
+
+/* =================================
+   RESPONSIVE DESIGN - TABLETS
+================================= */
+
+@media(max-width: 1000px) {
+
+    .country-container {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    .restaurant-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero-text h1 {
+        font-size: 50px;
+    }
+
+}
+
+
+/* =================================
+   RESPONSIVE DESIGN - MOBILE
+================================= */
+
+@media(max-width: 600px) {
+
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    nav a {
+        margin: 7px;
+    }
+
+    .hero {
+        flex-direction: column;
+    }
+
+    .hero-text,
+    .hero-image {
+        width: 100%;
+    }
+
+    .hero-text h1 {
+        font-size: 43px;
+    }
+
+    .country-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .restaurant-container {
+        grid-template-columns: 1fr;
+    }
+
+    .gem {
+        flex-direction: column;
+    }
+
+    .gem img,
+    .gem-content {
+        width: 100%;
+    }
+
+    .gem-content {
+        padding: 40px 7%;
+    }
+
+    .gem-content h2 {
+        font-size: 32px;
+    }
+
+    .about h2 {
+        font-size: 34px;
+    }
+
+    .more-gems {
+        padding: 55px 8%;
+    }
+
+    .more-gems h2 {
+        font-size: 32px;
+    }
+
+    .more-text {
+        font-size: 15px;
+        line-height: 1.7;
+    }
+
+    footer {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+}
